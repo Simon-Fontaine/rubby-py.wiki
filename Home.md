@@ -1,3 +1,5 @@
+DÉMO: https://www.youtube.com/watch?v=wOKlSWlfksM
+
 # Résumé de l'Objectif de l'Application, de son Contexte et des Fonctionnalités Implémentées :
 
 L'application est un bot Discord développé en Python avec la bibliothèque Disnake. Son objectif principal est de gérer des giveaways au sein de différents serveurs Discord (guilds). Chaque giveaway est stocké dans une base de données MongoDB. Les fonctionnalités principales incluent la création de giveaways avec un titre, une description, la spécification d'un rôle requis pour participer, un nombre maximal de gagnants, et la gestion de la timezone pour déterminer la date et l'heure de la fin d'un giveaway.
